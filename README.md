@@ -854,8 +854,6 @@ PM2 Documentation:
 
 https://pm2.keymetrics.io/docs/
 
----
-
 **Project Status: Successfully Deployed**
 
 **Live Application:** http://16.170.228.49
